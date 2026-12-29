@@ -127,21 +127,13 @@ rss:
   # - 正整数：覆盖全局设置，只推送此天数内的文章
   # - 0：禁用此频道的新鲜度过滤，推送所有文章
   feeds:
-    - id: "product-hunt"
-      name: "Product Hunt 新品"
-      url: "https://www.producthunt.com/feed"
+    - id: "ifanr"
+      name: "爱范儿"
+      url: "https://www.ifanr.com/feed"
 
-    - id: "show-hn"
-      name: "Hacker News Show HN"
-      url: "https://hnrss.org/show"
-
-    - id: "hacker-news"
-      name: "Hacker News"
-      url: "https://hnrss.org/frontpage"
-
-    - id: "huggingface-blog"
-      name: "Hugging Face Blog"
-      url: "https://huggingface.co/blog/feed.xml"
+    - id: "ithome"
+      name: "IT之家"
+      url: "https://www.ithome.com/rss/"
 
     - id: "sspai"
       name: "少数派"
@@ -150,6 +142,14 @@ rss:
     - id: "appinn"
       name: "小众软件"
       url: "https://www.appinn.com/feed/"
+
+    - id: "iplaysoft"
+      name: "异次元软件世界"
+      url: "https://www.iplaysoft.com/feed"
+
+    - id: "oschina"
+      name: "开源中国"
+      url: "https://www.oschina.net/news/rss"
 
     # 自定义源示例
     # - id: "custom-feed"
@@ -303,7 +303,7 @@ display:
   # 推送展示由 regions.standalone 控制，AI 分析由 ai_analysis.include_standalone 控制
   standalone:
     platforms: ["zhihu", "wallstreetcn-hot"]     # 热榜平台 ID 列表（如 ["zhihu", "weibo"]）
-    rss_feeds: ["product-hunt", "show-hn"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
+    rss_feeds: ["appinn", "sspai", "ifanr"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
     max_items: 20                                # 每个源最多展示条数（0=不限制）
 
 
