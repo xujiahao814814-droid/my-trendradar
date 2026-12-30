@@ -5,6 +5,9 @@
 
 [WORD_GROUPS]
 
+[赛博鸡蛋与AI福利]
+/赛博鸡蛋|免费额度|免费Token|白嫖|限时免费|免费API|福利/ => 赛博鸡蛋
+
 [AI 新品与大模型]
 /\bOpenAI\b|\bChatGPT\b|\bClaude\b|\bAnthropic\b|\bGemini\b|\bDeepSeek\b|\bGrok\b|\bSora\b/ => 大模型
 /\bAI\b|人工智能|大模型|智能体|\bAgent\b|开源模型|\bQwen\b|\bMiniMax\b|\bGLM\b|\bMCP\b/ => AI产品
