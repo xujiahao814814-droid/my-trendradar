@@ -139,6 +139,34 @@ rss:
       name: "赛博鸡蛋 GitHub福利清单"
       url: "https://github.com/maoyu92/cyber-egg/commits.atom"
       max_age_days: 3
+    - id: "y00x2-tg"
+      name: "云里雾里自留地 Telegram频道"
+      url: "https://rsshub.rssforever.com/telegram/channel/Y00X2"
+      max_age_days: 3
+    - id: "linuxdo-welfare"
+      name: "LINUX DO 福利羊毛"
+      url: "https://linux.do/c/welfare/36.rss"
+      max_age_days: 2
+    - id: "v2ex-deals"
+      name: "V2EX 优惠信息"
+      url: "https://www.v2ex.com/feed/tab/deals.xml"
+      max_age_days: 3
+    - id: "nodeseek"
+      name: "NodeSeek 社区新帖"
+      url: "https://rss.nodeseek.com/"
+      max_age_days: 2
+    - id: "awesome-freellm"
+      name: "Awesome Free LLM APIs (242+免费API)"
+      url: "https://github.com/open-free-llm-api/awesome-freellm-apis/commits.atom"
+      max_age_days: 7
+    - id: "free-llm-gh"
+      name: "Free-LLM (570+免费模型目录)"
+      url: "https://github.com/nejib1/Free-LLM/commits.atom"
+      max_age_days: 7
+    - id: "permanent-freellm"
+      name: "Permanent Free LLM APIs"
+      url: "https://github.com/mnfst/awesome-free-llm-apis/commits.atom"
+      max_age_days: 7
 
     - id: "ifanr"
       name: "爱范儿"
@@ -316,7 +344,7 @@ display:
   # 推送展示由 regions.standalone 控制，AI 分析由 ai_analysis.include_standalone 控制
   standalone:
     platforms: ["zhihu", "wallstreetcn-hot"]     # 热榜平台 ID 列表（如 ["zhihu", "weibo"]）
-    rss_feeds: ["saibodan", "saibojidan-tg", "cyber-egg-gh", "appinn", "sspai", "ifanr"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
+    rss_feeds: ["saibodan", "saibojidan-tg", "y00x2-tg", "linuxdo-welfare", "v2ex-deals", "cyber-egg-gh", "awesome-freellm"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
     max_items: 20                                # 每个源最多展示条数（0=不限制）
 
 
