@@ -127,6 +127,19 @@ rss:
   # - 正整数：覆盖全局设置，只推送此天数内的文章
   # - 0：禁用此频道的新鲜度过滤，推送所有文章
   feeds:
+    - id: "saibodan"
+      name: "赛博鸡蛋·每日AI福利"
+      url: "https://saibodan.com/feed.xml"
+      max_age_days: 3
+    - id: "saibojidan-tg"
+      name: "赛博鸡蛋 Telegram频道"
+      url: "https://rsshub.rssforever.com/telegram/channel/saibojidan"
+      max_age_days: 3
+    - id: "cyber-egg-gh"
+      name: "赛博鸡蛋 GitHub福利清单"
+      url: "https://github.com/maoyu92/cyber-egg/commits.atom"
+      max_age_days: 3
+
     - id: "ifanr"
       name: "爱范儿"
       url: "https://www.ifanr.com/feed"
@@ -303,7 +316,7 @@ display:
   # 推送展示由 regions.standalone 控制，AI 分析由 ai_analysis.include_standalone 控制
   standalone:
     platforms: ["zhihu", "wallstreetcn-hot"]     # 热榜平台 ID 列表（如 ["zhihu", "weibo"]）
-    rss_feeds: ["appinn", "sspai", "ifanr"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
+    rss_feeds: ["saibodan", "saibojidan-tg", "cyber-egg-gh", "appinn", "sspai", "ifanr"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
     max_items: 20                                # 每个源最多展示条数（0=不限制）
 
 
